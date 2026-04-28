@@ -60,8 +60,8 @@ class Bird:
     def change_img(self, num: int, screen: pg.Surface):
         """
         こうかとん画像を切り替え，画面に転送する
-        引数1 num：こうかとん画像ファイル名の番号
-        引数2 screen：画面Surface
+        引数1 num：こうかとん画像ファイル名の番号(intインスタンス)
+        引数2 screen：画面Surface(pg.Surface)
         """
         self.img = pg.transform.rotozoom(pg.image.load(f"fig/{num}.png"), 0, 0.9)
         screen.blit(self.img, self.rct)
